@@ -8,3 +8,7 @@ Kada otvorite VS Code unutar padajuće izbornika pod Terminal odaberete New Term
 Komanda: npx create-react-app .
 
 Navedena komanda je primjer kreiranja React projekta unutar direktorija koji ste otvorili. Ukoliko želite kreirati negdje dalje projekt dovoljno je umjesto točke navesti putanju. Primjer može biti npx create-react-app prvi-react-projekt, ova komanda unutar trenutnog direktorija kreira dodatni direktorij unutar kojega kreira React projekt.
+
+# Struktura
+
+Nakon uspješnog kreiranja projekta njegova sturktura izgleda ovako:
