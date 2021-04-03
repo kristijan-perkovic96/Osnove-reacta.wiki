@@ -1,4 +1,4 @@
-Osnove Reacta
+
 
 U ovome repozitoriju obradit će se uvod u React prema sljedećim temama: 
 
