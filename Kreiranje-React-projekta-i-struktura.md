@@ -1,6 +1,6 @@
 # Kreiranje 
 
-**Napomena:**Morate imati instaliran node.js
+**Napomena:** Morate imati instaliran node.js
 
 Za kreiranje React projekta potreban vam je jedan od vaših omiljenih razvojnih alata. U ovome primjeru koristit će se VS Code.
 Kada otvorite VS Code unutar padajuće izbornika pod Terminal odaberete New Terminal kako bi vam se otvorio terminal i unutar njega možete upisati komandu za kreiranje novoga React projekta.
