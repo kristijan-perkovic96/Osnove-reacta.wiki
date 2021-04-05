@@ -11,6 +11,17 @@ Navedena komanda je primjer kreiranja React projekta unutar direktorija koji ste
 
 # Struktura
 
-Nakon uspješnog kreiranja projekta njegova sturktura izgleda ovako:
+Nakon uspješnog kreiranja projekta njegova struktura izgleda ovako:
 
 ![](https://github.com/kristijan-perkovic96/Osnove-reacta/blob/master/Slike/struktura.png)
+
+Pošto se radi o web aplikaciji moramo imati neku html datoteku koja će služiti za prikaz svega što se želi prikazati. Unutar direktorija public možemo vidijeti da postoji datoteka index.html. Slobodno je otvorite. Kao što vidite unutar nje se nalazi jedan div element čiji id je root. Točno taj element nam služi za prikazivanje svega unutar aplikacije. Unutar direktorija src u datoteci index.js dohvaćamo taj element prema id-u te u njega smještamo inicijalnu komponentu App čija se implementacija nalazi unutar datoteke App.js. 
+
+Unutar App.js nalazi se naša prva mala aplikacija koja se inicijalno kreira. Služi za prikaz React loga.
+Otvorite terminal te u njega upišite: npm start Kako bite pokrenuli aplikaciju. Vašu aplikaciju možete vidjeti na adresi http://www.localhost:3000
+
+
+Promijenimo tekst "Edit src/App.js and save to reload." u "Moja prva promjena." Unutar datoteke App.js na liniji 10 obrišimo sve te upišimo "Moja prva promjena." Izmjene spremite s CTRL+s te će te odmah vidjeti promijenu.
+
+
+ 
