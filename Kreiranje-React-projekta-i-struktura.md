@@ -26,4 +26,4 @@ Promijenimo tekst "Edit src/App.js and save to reload." u "Moja prva promjena." 
 
 ![](https://github.com/kristijan-perkovic96/Osnove-reacta/blob/master/Slike/prvaPromjena.png)
 
- 
+Kako biste zaustavili aplikaciju dovoljno je u terminalu pritisnuti CTRL+c te nakon toga Y.
