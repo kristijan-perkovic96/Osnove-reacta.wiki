@@ -19,9 +19,11 @@ Pošto se radi o web aplikaciji moramo imati neku html datoteku koja će služit
 
 Unutar App.js nalazi se naša prva mala aplikacija koja se inicijalno kreira. Služi za prikaz React loga.
 Otvorite terminal te u njega upišite: npm start Kako bite pokrenuli aplikaciju. Vašu aplikaciju možete vidjeti na adresi http://www.localhost:3000
+
 ![](https://github.com/kristijan-perkovic96/Osnove-reacta/blob/master/Slike/logo.png)
 
 Promijenimo tekst "Edit src/App.js and save to reload." u "Moja prva promjena." Unutar datoteke App.js na liniji 10 obrišimo sve te upišimo "Moja prva promjena." Izmjene spremite s CTRL+s te će te odmah vidjeti promijenu.
+
 ![](https://github.com/kristijan-perkovic96/Osnove-reacta/blob/master/Slike/prvaPromjena.png)
 
  
