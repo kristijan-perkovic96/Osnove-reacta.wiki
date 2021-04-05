@@ -12,4 +12,5 @@ Navedena komanda je primjer kreiranja React projekta unutar direktorija koji ste
 # Struktura
 
 Nakon uspješnog kreiranja projekta njegova sturktura izgleda ovako:
+
 ![](https://github.com/kristijan-perkovic96/Osnove-reacta/blob/master/Slike/struktura.png)
