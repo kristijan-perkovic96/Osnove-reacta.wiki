@@ -1,1 +1,1 @@
-Welcome to the Osnove-reacta wiki!
+Dobrodošli na tečaj React-a. Sve vježbe su strukturirane na način da imate Wiki s objašnjenjem kako što radi te možete u projektu pronaći folder koji je vezan za tu vježbu.
